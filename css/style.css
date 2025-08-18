@@ -1,0 +1,98 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: 'Times New Roman', Times, serif;
+}
+a{text-decoration: none;}
+ul,li{list-style: none;}
+
+.container{
+  width: 100%;
+  height: 100vh;
+  background-image: url(../img/background.png);
+  background-position: center;
+  background-size: cover;
+  padding-left: 5%;
+  padding-right: 5%;
+  box-sizing: border-box;
+  position: relative;
+}
+.navbar{
+  width: 100%;
+  height: 15vh;
+  display: flex;
+  align-items: center;
+}
+.logo{
+  width: 160px;
+  cursor: pointer;
+}
+.catr{
+  width: 40px;
+  padding-left: 60px;
+}
+nav{
+  padding-left: 60px;
+  flex: 1;/*요소가 차지할수 있는 최대영역으로 넓이가 늘어남*/
+}
+nav > ul{
+  display: flex;
+  gap: 20px;
+}
+nav a{color: #333;}
+nav a:hover{color: #ff77cd;}
+
+.content{
+  margin-left: 10%;
+  margin-top: 10%;
+}
+.content h1{
+  font-size: 60px;
+  font-weight: 100;
+  margin-top: 24px;
+  margin-bottom: 15px;
+  color: #232d60;
+}
+.content p{
+  font-size: 20px;
+  color: #6a7199;
+}
+.content .btn{
+  display: inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(45deg, #87adfe, #ff77cd);
+  border-radius: 6px;
+  color: #fff;
+  box-sizing: 3px 8px 22px rgba(94, 28, 68, 0.15);
+}
+
+.arrow-icons{
+  margin-top: 40px;
+  display: flex;
+  gap: 25px;
+}
+.arrow-icons img{
+  width: 40px;
+  cursor: pointer;
+}
+
+.feature-img{
+  height: 90%;
+  position: absolute;
+  bottom: 0;
+  right: 160px;
+}
+.social-links{/*90도 회전*/
+  transform: rotate(-90deg);
+  position: absolute;
+  left: -80px;
+  bottom: 180px;
+}
+.social-links a{
+  color: #6a7199;
+  padding-left: 20px;
+  font-size: 14px;
+}
+.social-links a:hover{
+  color: #ff77cd;
+}
