@@ -27,7 +27,7 @@ ul,li{list-style: none;}
   width: 160px;
   cursor: pointer;
 }
-.catr{
+.cart{
   width: 40px;
   padding-left: 60px;
 }
@@ -63,7 +63,7 @@ nav a:hover{color: #ff77cd;}
   background: linear-gradient(45deg, #87adfe, #ff77cd);
   border-radius: 6px;
   color: #fff;
-  box-sizing: 3px 8px 22px rgba(94, 28, 68, 0.15);
+  box-shadow: 3px 8px 22px rgba(94, 28, 68, 0.15);
 }
 
 .arrow-icons{
